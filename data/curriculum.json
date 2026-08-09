@@ -1,0 +1,250 @@
+[
+  {
+    "day": 1,
+    "module": "Module 1: RAG & Vector Databases",
+    "topic": "Embeddings & Vector Spaces",
+    "objectives": ["Understand dense vector representations", "Compare Cosine vs Euclidean vs Inner Product metrics", "Chunking strategies"],
+    "tools": ["SentenceTransformers", "Tiktoken", "NumPy"],
+    "sample_mission": "Chunking Wikipedia & Benchmarking Vector Distance Metrics"
+  },
+  {
+    "day": 2,
+    "module": "Module 1: RAG & Vector Databases",
+    "topic": "Vector DB Architecture & Indexing",
+    "objectives": ["HNSW graphs vs IVF-Flat indexing", "Trade-offs between recall, index size, and QPS", "Scalar quantization"],
+    "tools": ["Qdrant", "Pinecone", "ChromaDB"],
+    "sample_mission": "Configuring HNSW M/efConstruction parameters for high QPS"
+  },
+  {
+    "day": 3,
+    "module": "Module 1: RAG & Vector Databases",
+    "topic": "Dense Retrieval Pipelines",
+    "objectives": ["Top-k retrieval optimization", "Metadata filtering pre vs post query", "Handling out-of-domain queries"],
+    "tools": ["LangChain", "LlamaIndex", "Qdrant Client"],
+    "sample_mission": "Building a Filtered Legal Document Search Engine"
+  },
+  {
+    "day": 4,
+    "module": "Module 1: RAG & Vector Databases",
+    "topic": "Hybrid Search & Reciprocal Rank Fusion (RRF)",
+    "objectives": ["Combining BM25 keyword search with dense embeddings", "Score normalization techniques", "RRF hyperparameter tuning"],
+    "tools": ["BM25Okapi", "Elasticsearch", "Qdrant"],
+    "sample_mission": "Hybrid Search with BM25 + Dense Embeddings and RRF"
+  },
+  {
+    "day": 5,
+    "module": "Module 1: RAG & Vector Databases",
+    "topic": "Cross-Encoder Reranking",
+    "objectives": ["Bi-encoder retrieval vs Cross-encoder scoring", "Cohere/BGE reranker integration", "Latency vs Precision trade-offs"],
+    "tools": ["Cohere Rerank API", "bge-reranker-large", "HuggingFace"],
+    "sample_mission": "Two-Stage Retrieval Pipeline with BGE Reranker"
+  },
+  {
+    "day": 6,
+    "module": "Module 1: RAG & Vector Databases",
+    "topic": "Advanced Chunking & Parent-Document Retrieval",
+    "objectives": ["Semantic chunking based on embedding distance", "Parent-child document linking", "Context window preservation"],
+    "tools": ["LlamaIndex", "LangChain DocumentTransformers"],
+    "sample_mission": "Hierarchical Parent-Child Retriever for Complex PDFs"
+  },
+  {
+    "day": 7,
+    "module": "Module 1: RAG & Vector Databases",
+    "topic": "RAG Evaluation Metrics (Ragas & TruLens)",
+    "objectives": ["Faithfulness vs Answer Relevance vs Context Recall", "LLM-as-a-Judge benchmarking", "Detecting hallucinations"],
+    "tools": ["Ragas", "TruLens", "DeepEval"],
+    "sample_mission": "Automated RAG Quality Pipeline using Ragas & LLM Judge"
+  },
+  {
+    "day": 8,
+    "module": "Module 2: Prompt Engineering & Context Management",
+    "topic": "Structured Prompting & Few-Shot In-Context Learning",
+    "objectives": ["System prompt architecture", "Dynamic few-shot exemplar selection", "Pydantic structured output validation"],
+    "tools": ["Pydantic", "Instructor", "Gemini API"],
+    "sample_mission": "Dynamic Few-Shot Prompt Router with Pydantic Parsing"
+  },
+  {
+    "day": 9,
+    "module": "Module 2: Prompt Engineering & Context Management",
+    "topic": "Chain-of-Thought & Reasoning Techniques",
+    "objectives": ["Zero-shot vs Manual CoT", "Tree of Thoughts (ToT) exploration", "Self-consistency decoding"],
+    "tools": ["OpenAI API", "Gemini 3.6 Flash", "DSPy"],
+    "sample_mission": "Tree-of-Thoughts Solver for Financial Code Auditing"
+  },
+  {
+    "day": 10,
+    "module": "Module 2: Prompt Engineering & Context Management",
+    "topic": "Long-Context Window Utilization & Lost-in-the-Middle",
+    "objectives": ["Effective attention distribution in 1M+ context", "Mitigating lost-in-the-middle phenomenon", "Context compression"],
+    "tools": ["Gemini 1.5 Pro / 2.5 Flash", "Anthropic Claude 3.5 Sonnet"],
+    "sample_mission": "Benchmarking Needle-in-a-Haystack Retrieval in 500k Tokens"
+  },
+  {
+    "day": 11,
+    "module": "Module 2: Prompt Engineering & Context Management",
+    "topic": "Prompt Optimization Frameworks (DSPy)",
+    "objectives": ["Compiling natural language prompts with DSPy", "BootstrapFewShot teleprompters", "Metric-driven prompt tuning"],
+    "tools": ["DSPy", "Optuna"],
+    "sample_mission": "Automatic System Prompt Optimization with DSPy Teleprompter"
+  },
+  {
+    "day": 12,
+    "module": "Module 2: Prompt Engineering & Context Management",
+    "topic": "Guardrails & Jailbreak Mitigation",
+    "objectives": ["Prompt injection defense patterns", "NeMo Guardrails", "Input/Output validation filters"],
+    "tools": ["NeMo Guardrails", "Llama Guard", "Receptiviti"],
+    "sample_mission": "Securing Enterprise Chatbot against Jailbreak & Data Leaks"
+  },
+  {
+    "day": 13,
+    "module": "Module 2: Prompt Engineering & Context Management",
+    "topic": "Structured Output & Function Schemas",
+    "objectives": ["JSON Schema definition for API function calls", "Handling schema violations", "Constrained decoding"],
+    "tools": ["Outlines", "Guidance", "JSON Schema"],
+    "sample_mission": "Strict Constrained JSON Generator for SQL Query Synthesis"
+  },
+  {
+    "day": 14,
+    "module": "Module 2: Prompt Engineering & Context Management",
+    "topic": "Context Caching & Token Cost Optimization",
+    "objectives": ["Prompt caching mechanisms in Claude/Gemini", "Token reduction strategies", "Cost estimation engines"],
+    "tools": ["Gemini Context Caching", "Anthropic Prompt Caching"],
+    "sample_mission": "Implementing Persistent Prompt Caching for Code Repository Q&A"
+  },
+  {
+    "day": 15,
+    "module": "Module 3: Agentic AI & Tool Orchestration",
+    "topic": "Single-Agent Tool Execution Loops",
+    "objectives": ["ReAct (Reason + Act) loop architecture", "Tool binding & argument extraction", "Max iterations & loop detection"],
+    "tools": ["LangChain Agents", "LlamaIndex ReAct", "Custom Python Engine"],
+    "sample_mission": "ReAct Agent with Terminal Execution & Search Tools"
+  },
+  {
+    "day": 16,
+    "module": "Module 3: Agentic AI & Tool Orchestration",
+    "topic": "Multi-Agent Supervisor & Worker Patterns",
+    "objectives": ["Hierarchical agent topologies", "Supervisor routing logic", "Shared agent memory and state reduction"],
+    "tools": ["LangGraph", "AutoGen", "Google Antigravity SDK"],
+    "sample_mission": "Multi-Agent Supervisor Routing for Code Refactoring Pipeline"
+  },
+  {
+    "day": 17,
+    "module": "Module 3: Agentic AI & Tool Orchestration",
+    "topic": "State Graphs & Cyclic Agent Workflows",
+    "objectives": ["Directed state graph creation", "Conditional edge routing", "Human-in-the-loop approval nodes"],
+    "tools": ["LangGraph", "StateGraph Engine"],
+    "sample_mission": "Cyclic Research & Drafting Graph with Human Review Step"
+  },
+  {
+    "day": 18,
+    "module": "Module 3: Agentic AI & Tool Orchestration",
+    "topic": "Agentic Memory Systems (Short-term vs Episodic)",
+    "objectives": ["Thread state persistence", "Episodic memory recall with Vector DB", "Summarization memory eviction"],
+    "tools": ["Mem0", "Zep", "LangGraph Checkpointer"],
+    "sample_mission": "Persistent Memory Store for Personal Assistant Agent"
+  },
+  {
+    "day": 19,
+    "module": "Module 3: Agentic AI & Tool Orchestration",
+    "topic": "Subagent Delegation & Parallel Execution",
+    "objectives": ["Fan-out / Fan-in parallel execution", "Async task dispatching", "Handling race conditions in state"],
+    "tools": ["Python asyncio", "LangGraph Parallel Nodes"],
+    "sample_mission": "Parallel Code Auditor Subagents with Aggregator Node"
+  },
+  {
+    "day": 20,
+    "module": "Module 3: Agentic AI & Tool Orchestration",
+    "topic": "Agent Error Recovery & Self-Correction",
+    "objectives": ["Catching tool invocation exceptions", "Refinement loops on syntax errors", "Fallback tool selection"],
+    "tools": ["Python Tracebacks", "LangGraph Retry Policies"],
+    "sample_mission": "Self-Healing Python Code Execution Agent"
+  },
+  {
+    "day": 21,
+    "module": "Module 3: Agentic AI & Tool Orchestration",
+    "topic": "Autonomous Agent Evaluation & Benchmarks",
+    "objectives": ["SWE-bench task execution methodology", "Agent trajectory logging", "Pass@k metric evaluation"],
+    "tools": ["SWE-bench", "AgentBench", "Helicone"],
+    "sample_mission": "Evaluating Agent Coding Trajectories on Bug Fix Datasets"
+  },
+  {
+    "day": 22,
+    "module": "Module 4: Model Context Protocol (MCP)",
+    "topic": "MCP Core Specification & Client-Server Architecture",
+    "objectives": ["MCP JSON-RPC protocol specification", "Stdio vs SSE transport layers", "Resource vs Tool vs Prompt abstractions"],
+    "tools": ["Model Context Protocol SDK", "TypeScript / Python MCP SDK"],
+    "sample_mission": "Building an Express & Stdio MCP Server for Local Postgres DB"
+  },
+  {
+    "day": 23,
+    "module": "Module 4: Model Context Protocol (MCP)",
+    "topic": "Custom MCP Tools & Resource Exporters",
+    "objectives": ["Exposing dynamic schema tools via MCP", "Exposing read-only file/URI resources", "Dynamic discovery"],
+    "tools": ["@modelcontextprotocol/sdk"],
+    "sample_mission": "Custom GitHub Repo Inspection MCP Server"
+  },
+  {
+    "day": 24,
+    "module": "Module 4: Model Context Protocol (MCP)",
+    "topic": "MCP Sampling & Subagent Delegation",
+    "objectives": ["Host server requesting sampling from client", "Securing context boundaries", "MCP agentic chaining"],
+    "tools": ["MCP Client Host", "Gemini Provider"],
+    "sample_mission": "Implementing MCP Client Sampling for Agentic Tool Execution"
+  },
+  {
+    "day": 25,
+    "module": "Module 4: Model Context Protocol (MCP)",
+    "topic": "Security, Governance & Permission Handling in MCP",
+    "objectives": ["OAuth2 authorization for remote MCP tools", "Sandboxing file system tools", "Input payload sanitization"],
+    "tools": ["Docker", "MCP Gateway", "JWKS"],
+    "sample_mission": "Sandboxed File Manager MCP Server with Role-Based Access Control"
+  },
+  {
+    "day": 26,
+    "module": "Module 4: Model Context Protocol (MCP)",
+    "topic": "Federated MCP Tool Aggregation",
+    "objectives": ["Connecting host agent to multiple remote MCP servers", "Tool namespace collision handling", "Dynamic routing"],
+    "tools": ["MCP Host Proxy", "TypeScript SDK"],
+    "sample_mission": "Multi-Server MCP Router connecting Slack, Jira, and GitHub tools"
+  },
+  {
+    "day": 27,
+    "module": "Module 5: AI Deployment & Production Systems",
+    "topic": "LLM Inference Acceleration (vLLM, Ollama, TensorRT-LLM)",
+    "objectives": ["PagedAttention mechanics", "Continuous batching", "Quantization techniques (AWQ, GPTQ, GGUF)"],
+    "tools": ["vLLM", "TensorRT-LLM", "Ollama"],
+    "sample_mission": "Benchmarking vLLM Throughput on Llama 3 8B with PagedAttention"
+  },
+  {
+    "day": 28,
+    "module": "Module 5: AI Deployment & Production Systems",
+    "topic": "API Gateway, Rate-Limiting & Load Balancing",
+    "objectives": ["Token bucket rate limiting", "Load balancing across multiple inference endpoints", "Fallbacks & circuit breakers"],
+    "tools": ["LiteLLM Proxy", "Kong Gateway", "Redis"],
+    "sample_mission": "Deploying LiteLLM Enterprise Proxy with Redis Rate Limiting"
+  },
+  {
+    "day": 29,
+    "module": "Module 5: AI Deployment & Production Systems",
+    "topic": "Observability, Tracing & Cost Monitoring",
+    "objectives": ["Distributed tracing for agent spans", "Latency degradation tracking", "Cost attribution per user session"],
+    "tools": ["LangSmith", "Phoenix Arize", "OpenTelemetry"],
+    "sample_mission": "Instrumenting OpenTelemetry Tracing across Multi-Agent RAG Service"
+  },
+  {
+    "day": 30,
+    "module": "Module 5: AI Deployment & Production Systems",
+    "topic": "Fine-Tuning & Parameter-Efficient Tuning (LoRA / QLoRA)",
+    "objectives": ["PEFT LoRA adapter injection", "QLoRA 4-bit quantization fine-tuning", "Dataset formatting & alignment"],
+    "tools": ["HuggingFace PEFT", "Unsloth", "TRL Trainer"],
+    "sample_mission": "Fine-Tuning Mistral-7B on Enterprise API Docs with Unsloth"
+  },
+  {
+    "day": 31,
+    "module": "Module 5: AI Deployment & Production Systems",
+    "topic": "Capstone Production Architecture & Resilience",
+    "objectives": ["End-to-end production AI system architecture", "Graceful degradation under high concurrency", "SLA monitoring"],
+    "tools": ["Kubernetes", "Prometheus", "FastAPI"],
+    "sample_mission": "Deploying Production-Grade Enterprise Agent System with Autoscaling"
+  }
+]

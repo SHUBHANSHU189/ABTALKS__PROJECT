@@ -1,0 +1,101 @@
+[
+  {
+    "candidate_id": "cand_101",
+    "name": "Alex Morgan",
+    "target_role": "Senior AI Systems Engineer",
+    "completed_days": [1, 2, 4, 5, 8, 9, 10, 12, 15, 16, 17, 22, 23, 27, 28, 31],
+    "skipped_days": [3, 6, 7, 11, 13, 14, 18, 19, 20, 21, 24, 25, 26, 29, 30],
+    "mission_attempts": [
+      {
+        "day": 4,
+        "mission": "Hybrid Search with BM25 + Dense Embeddings and RRF",
+        "score": 92,
+        "feedback": "Implemented Reciprocal Rank Fusion smoothly with clean score normalization."
+      },
+      {
+        "day": 10,
+        "mission": "Needle-in-a-Haystack Retrieval in 500k Tokens",
+        "score": 88,
+        "feedback": "Good understanding of context window attention dynamics in Gemini."
+      },
+      {
+        "day": 16,
+        "mission": "Multi-Agent Supervisor Routing",
+        "score": 75,
+        "feedback": "Built working supervisor pattern but struggled slightly with state isolation across subagents."
+      },
+      {
+        "day": 22,
+        "mission": "Express & Stdio MCP Server for Local Postgres",
+        "score": 94,
+        "feedback": "Exceptional implementation of MCP JSON-RPC protocol over Stdio."
+      }
+    ],
+    "learning_signals": {
+      "strengths": ["Vector Search Hybrid Reranking", "MCP JSON-RPC Server Setup", "vLLM Continuous Batching"],
+      "weaknesses": ["Multi-Agent State Reduction Synchronization", "Prompt Injection Defense Filters"]
+    }
+  },
+  {
+    "candidate_id": "cand_102",
+    "name": "Priya Sharma",
+    "target_role": "RAG & LLM Application Developer",
+    "completed_days": [1, 2, 3, 4, 5, 6, 7, 8, 9, 13, 14, 15, 18, 22, 27, 29],
+    "skipped_days": [10, 11, 12, 16, 17, 19, 20, 21, 23, 24, 25, 26, 28, 30, 31],
+    "mission_attempts": [
+      {
+        "day": 5,
+        "mission": "Two-Stage Retrieval Pipeline with BGE Reranker",
+        "score": 95,
+        "feedback": "Flawless integration of Cross-Encoder reranker with low latency."
+      },
+      {
+        "day": 7,
+        "mission": "Automated RAG Quality Pipeline using Ragas",
+        "score": 90,
+        "feedback": "Thorough benchmark setup measuring Faithfulness and Context Recall."
+      },
+      {
+        "day": 18,
+        "mission": "Persistent Memory Store for Personal Assistant Agent",
+        "score": 82,
+        "feedback": "Good vector memory recall, but eviction threshold needed optimization."
+      }
+    ],
+    "learning_signals": {
+      "strengths": ["RAG Evaluation Metrics (Ragas)", "Two-stage Cross-Encoder Reranking", "Constrained JSON Schema Output"],
+      "weaknesses": ["Hierarchical Multi-Agent Workflows", "PEFT/LoRA Fine-tuning"]
+    }
+  },
+  {
+    "candidate_id": "cand_103",
+    "name": "David Chen",
+    "target_role": "AI Infrastructure & Agent Architect",
+    "completed_days": [8, 9, 11, 12, 15, 16, 17, 19, 20, 21, 22, 24, 26, 27, 28, 31],
+    "skipped_days": [1, 2, 3, 4, 5, 6, 7, 10, 13, 14, 18, 23, 25, 29, 30],
+    "mission_attempts": [
+      {
+        "day": 17,
+        "mission": "Cyclic Research & Drafting Graph with Human Review",
+        "score": 96,
+        "feedback": "Outstanding LangGraph cyclic state implementation with human approval node."
+      },
+      {
+        "day": 20,
+        "mission": "Self-Healing Python Code Execution Agent",
+        "score": 91,
+        "feedback": "Smart exception parsing and automated prompt retry loop."
+      },
+      {
+        "day": 28,
+        "mission": "LiteLLM Enterprise Proxy with Redis Rate Limiting",
+        "score": 89,
+        "feedback": "Robust rate limiting and fallback configuration across endpoints."
+      }
+    ],
+    "learning_signals": {
+      "strengths": ["Cyclic Agent State Graphs (LangGraph)", "Self-Healing Code Execution", "Enterprise Inference Rate Limiting"],
+      "weaknesses": ["Hybrid BM25 Vector Search RRF", "Semantic Chunking"]
+    }
+  }
+]
